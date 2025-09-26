@@ -9,7 +9,7 @@ use NeuronAI\Observability\Events\PostProcessing;
 use NeuronAI\Observability\Events\SchemaGenerated;
 use NeuronAI\Observability\Events\SchemaGeneration;
 use NeuronAI\Workflow\Edge;
-use Psr\Log\LoggerInterface;
+use\Concrete\Core\Support\Facade\Log;
 use Psr\Log\LogLevel;
 
 /**
